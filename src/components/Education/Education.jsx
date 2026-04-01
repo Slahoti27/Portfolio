@@ -30,10 +30,10 @@ function Education() {
             <div className="box">
                 <i class="fas fa-graduation-cap"></i>
                 <span>2024</span>
-                <h3>Computer Science and Ebgineering</h3>
+                <h3>Computer Science and Engineering</h3>
                 <p>SSGMCE<br>
                 </br>
-                Pursuing</p>
+                9.49 GPA</p>
             </div>
             <div className="image">
             <img src={edu} alt="education"/></div>

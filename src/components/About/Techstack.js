@@ -15,12 +15,19 @@ import {
   SiReact,
   SiJava,
   SiMysql,
+  SiPostgresql,
+  SiVuedotjs,
+  SiVuetify,
+  SiSequelize,
+  SiNodedotjs,
+  SiExpress,
+  SiLinux,
 } from "react-icons/si";
 
 function Techstack() {
   return (
     <Row style={{ justifyContent: "center", paddingBottom: "50px" }}>
-      
+
       <Col xs={4} md={2} className="tech-icons">
         <DiHtml5 />
       </Col>
@@ -31,7 +38,19 @@ function Techstack() {
         <DiJavascript1 />
       </Col>
       <Col xs={4} md={2} className="tech-icons">
-        <SiPhp />
+        <SiVuedotjs />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiVuetify />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiSequelize />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiNodedotjs />
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiLinux />
       </Col>
       <Col xs={4} md={2} className="tech-icons">
         <SiReact />

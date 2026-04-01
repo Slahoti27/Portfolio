@@ -7,6 +7,8 @@ import {
   SiGithub,
   SiPhpmyadmin,
   SiGooglechrome,
+  SiMicrosoftedge,
+  SiGitlab,
 } from "react-icons/si";
 
 function Toolstack() {
@@ -28,7 +30,16 @@ function Toolstack() {
         <SiPhpmyadmin/>
       </Col>
       <Col xs={4} md={2} className="tech-icons">
+        <SiVisualstudiocode/>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiMicrosoftedge/>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
         <SiGooglechrome/>
+      </Col>
+      <Col xs={4} md={2} className="tech-icons">
+        <SiGitlab/>
       </Col>
     </Row>
   );

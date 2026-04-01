@@ -10,7 +10,7 @@ function AboutCard() {
           <p style={{ textAlign: "justify" }}>
             Hi Everyone, I am <span className="purple">Surabhi Lahoti </span>
             from <span className="purple"> Amravati, MS, India.</span>
-            <br />I am a Computer Science Engineer.
+            <br />I am a Software Engineer.
             <br />
             <br />
             Apart from coding, some other activities that I love to do!
@@ -20,10 +20,10 @@ function AboutCard() {
               <ImPointRight /> Listening Music
             </li>
             <li className="about-activity">
-              <ImPointRight /> Cooking
+              <ImPointRight /> Reading Books
             </li>
             <li className="about-activity">
-              <ImPointRight /> Travelling
+              <ImPointRight /> I also follow F1
             </li>
           </ul>
 

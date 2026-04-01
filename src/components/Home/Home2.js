@@ -1,10 +1,9 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/avatar.svg";
+import myImg from "../../Assets/avatar.avif";
 import Tilt from "react-parallax-tilt";
 import {
   AiFillGithub,
-  AiOutlineTwitter,
   AiFillInstagram,
 } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
@@ -19,11 +18,11 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I'm Surabhi, third year Computer Science Engineering Student of SSGMCE. My passion drives me to learn new things everyday.
+              I'm Surabhi, Software Engineer. My passion drives me to learn new things everyday.
               <br />
               <br />I am fluent in classics like
               <i>
-                <b className="purple"> HTML, CSS, Core java, MySQL and Python. </b>
+                <b className="purple"> Javascript, VueJS, Vuetify JS, NodeJS, ExpressJS, PostgreSQL, Sequelize and Python. </b>
               </i>
               <br />
               <br />
@@ -32,7 +31,7 @@ function Home2() {
                 <b className="purple">Web Technologies and Products </b> and
                 also in areas related to{" "}
                 <b className="purple">
-                  Machine Leaning and UI/UX Designing.
+                  Full Stack Development and REST API Integrations.
                 </b>
               </i>
               <br />
